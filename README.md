@@ -30,7 +30,7 @@ Welcome to my GitHub profile! I specialize in building dynamic, responsive, and 
 ## 📞 Let’s Build Together!
 - 🌐 [Portfolio Website](https://www.behnamsepehri.de/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/behnam-sepehri/)
-- 📧 Email: [behnam.sep@gmail.com](mailto:dev@behnamsepehri.de)
+- 📧 Email: [dev@behnamsepehri.de](mailto:dev@behnamsepehri.de)
 
 
 
