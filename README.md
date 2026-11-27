@@ -28,9 +28,9 @@ Welcome to my GitHub profile! I specialize in building dynamic, responsive, and 
 - Recognized for delivering clean, maintainable, and well-documented code.
 
 ## 📞 Let’s Build Together!
-- 🌐 [Portfolio Website](https://www.behnamsepehri.nl/)
+- 🌐 [Portfolio Website](https://www.behnamsepehri.de/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/behnam-sepehri/)
-- 📧 Email: [behnam.sep@gmail.com](mailto:behnam.sep@gmail.com)
+- 📧 Email: [behnam.sep@gmail.com](mailto:dev@behnamsepehri.de)
 
 
 
