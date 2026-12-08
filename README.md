@@ -1,5 +1,5 @@
 # Hi there! 👋 I'm Behnam Sepehri
-# Front-End Developer | Creating Engaging Web Experiences
+# Fullstack Developer | Creating Engaging Web Experiences
 
 Welcome to my GitHub profile! I specialize in building dynamic, responsive, and user-friendly web applications. I’m passionate about turning complex problems into elegant solutions and constantly improving my craft with the latest technologies in front-end development.
 
